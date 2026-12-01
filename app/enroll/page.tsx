@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { trackEvent } from "@/lib/fpixel";
 import { 
   CheckCircle, 
   HelpCircle, 
@@ -28,6 +29,17 @@ const EnrollmentPage = () => {
     setIsSubmitting(true);
     // Simulate network request
     setTimeout(() => {
+      if (formType === "enroll") {
+        trackEvent("CompleteRegistration", {
+          content_name: "Enrollment Application",
+          status: true,
+        });
+      } else {
+        trackEvent("Lead", {
+          content_name: "Enrollment Enquiry",
+          content_category: "Enquiry",
+        });
+      }
       setIsSubmitting(false);
       setIsSuccess(true);
     }, 1500);

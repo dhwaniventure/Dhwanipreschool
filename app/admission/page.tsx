@@ -7,6 +7,7 @@ import { createEmail } from "@/lib/actions/blog";
 import { EmailFormschemaType } from "@/lib/schema";
 import { PostgrestSingleResponse } from "@supabase/supabase-js";
 import { toast } from "sonner";
+import { markLeadTracked, trackEvent } from "@/lib/fpixel";
 export default function Page() {
   const router = useRouter();
   
@@ -57,6 +58,11 @@ export default function Page() {
         });
         setIsLoading(false); // Stop loading on API error
       } else {
+        trackEvent("Lead", {
+          content_name: "Admission Inquiry",
+          content_category: "Admission",
+        });
+        markLeadTracked();
         toast("successfully added the email 🎉", {
           description: data.email,
         });

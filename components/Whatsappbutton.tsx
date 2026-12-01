@@ -1,6 +1,7 @@
 "use client"
 import React, { useState } from "react";
 import { BsWhatsapp } from "react-icons/bs";
+import { trackEvent } from "@/lib/fpixel";
 function Whatsappbutton() {
       const [isHovered, setIsHovered] = useState(false);
       // Replace this with your actual WhatsApp number (include country code without + sign)
@@ -8,6 +9,7 @@ function Whatsappbutton() {
       const message = "Hi! I would like to know more about your diagnostic services.";
       
       const handleWhatsAppClick = () => {
+        trackEvent("Contact", { content_name: "Floating WhatsApp Button" });
         const encodedMessage = encodeURIComponent(message);
         const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
         window.open(whatsappUrl, '_blank');

@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { subscribeNewsletter } from "@/lib/actions/blog";
+import { trackEvent } from "@/lib/fpixel";
 import { Fredoka, Quicksand, Kalam } from 'next/font/google';
 
 import logo from "../public/logo.png";
@@ -103,6 +104,10 @@ const Footer = () => {
         if (res.alreadySubscribed) {
           toast.info("You're already subscribed with this email address! ✨");
         } else {
+          trackEvent("Lead", {
+            content_name: "Newsletter Subscription",
+            content_category: "Newsletter",
+          });
           toast.success("Thank you for subscribing to our newsletter! 🎉");
         }
         setEmail("");

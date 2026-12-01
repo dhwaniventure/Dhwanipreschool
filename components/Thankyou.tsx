@@ -1,10 +1,11 @@
 "use client"
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import MegaDiagnosticsNavbar from '@/app/navbar/navbar';
 import { Fredoka, Quicksand } from 'next/font/google';
 import { CheckCircle2, MessageCircle } from 'lucide-react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
+import { consumeLeadTracked, trackEvent } from '@/lib/fpixel';
 
 // --- FONTS ---
 const titleFont = Fredoka({
@@ -20,6 +21,19 @@ const bodyFont = Quicksand({
 });
 
 function ThankYouPage() {
+  const hasTrackedLead = useRef(false);
+
+  useEffect(() => {
+    if (hasTrackedLead.current) {
+      return;
+    }
+    hasTrackedLead.current = true;
+
+    if (!consumeLeadTracked()) {
+      trackEvent("Lead", { content_name: "Thank You Page" });
+    }
+  }, []);
+
   return (
     <div className={`w-full mt-20 flex flex-col min-h-screen bg-indigo-50 relative overflow-hidden ${bodyFont.className}`}>
       <MegaDiagnosticsNavbar />
@@ -70,6 +84,7 @@ function ThankYouPage() {
               href="https://wa.me/919071525966"
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackEvent("Contact", { content_name: "Thank You WhatsApp" })}
               className="inline-flex items-center justify-center bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold py-4 px-8 rounded-2xl transition-all duration-300 shadow-lg hover:shadow-[#25D366]/30 hover:-translate-y-1 w-full sm:w-auto"
             >
               <MessageCircle className="w-6 h-6 mr-3" />

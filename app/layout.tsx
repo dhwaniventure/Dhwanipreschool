@@ -2,6 +2,7 @@ import './globals.css'
 import { ThemeProvider } from '@/components/theme-provider'
 import { Analytics } from "@vercel/analytics/react"
 import Footer from '@/components/Footer';
+import MetaPixel from '@/components/MetaPixel';
 import { Toaster } from "@/components/ui/sonner"
 import Navbar from './navbar/navbar';
 import { SpeedInsights } from "@vercel/speed-insights/next"
@@ -61,6 +62,7 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet" />
       </head>
       <body>
+        <MetaPixel />
         <Navbar />
 
         <ThemeProvider

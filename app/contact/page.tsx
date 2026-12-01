@@ -18,6 +18,7 @@ import { Fredoka, Quicksand } from 'next/font/google';
 import ContactHeader from "@/components/AboutHeader";
 import { toast } from "sonner";
 import supabase from "@/utils/supabase/supabase";
+import { trackEvent } from "@/lib/fpixel";
 
 // --- FONTS ---
 const titleFont = Fredoka({
@@ -97,6 +98,10 @@ const ContactPage: React.FC = () => {
             console.error("Supabase message insert error:", error);
             toast.error(error.message || "Failed to submit message. Please try again.");
          } else {
+            trackEvent("Contact", {
+               content_name: "Contact Form",
+               content_category: "Contact",
+            });
             toast.success("Thank you! Your message has been sent successfully.");
             setName("");
             setEmail("");
@@ -174,7 +179,10 @@ const ContactPage: React.FC = () => {
                         </p>
 
                         <button
-                           onClick={() => window.open('https://wa.me/919071525966', '_blank')}
+                           onClick={() => {
+                              trackEvent("Contact", { content_name: "Contact Page WhatsApp" });
+                              window.open('https://wa.me/919071525966', '_blank');
+                           }}
                            className="group flex items-center gap-3 bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-500 hover:to-teal-600 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:shadow-emerald-200 transition-all hover:-translate-y-1"
                         >
                            <MessageCircle className="w-6 h-6 fill-white" />

@@ -2,6 +2,7 @@
 import MegaDiagnosticsNavbar from '../navbar/navbar';
 import React, { useEffect, useRef, useState } from 'react';
 import { Card, CardContent } from '@/components/ui/card';
+import { trackEvent } from '@/lib/fpixel';
 import { Button } from '@/components/ui/button';
 import { 
   Award, 
@@ -104,6 +105,9 @@ const MegaCareers = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    trackEvent('SubmitApplication', {
+      content_name: formData.position || 'Career Application',
+    });
     
     // Format the message for WhatsApp
     const message = `Hi! I'm interested in joining Mega Diagnostics.
