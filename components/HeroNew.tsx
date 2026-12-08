@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useCallback, useRef } from "react";
-import { motion, useMotionValue, useTransform, useSpring } from "framer-motion";
+import React, { useState, useEffect, useCallback, useRef } from "react";
+import { motion, AnimatePresence, useMotionValue, useTransform, useSpring } from "framer-motion";
 import { ArrowRight, PlayCircle, Cloud } from "lucide-react";
 import { Fredoka, Quicksand, Kalam, Luckiest_Guy } from 'next/font/google';
 import Link from "next/link";
@@ -32,6 +32,13 @@ const bubbleFont = Luckiest_Guy({
   subsets: ['latin'],
   weight: ['400']
 });
+
+// Dummy images for the carousel.
+const carouselImages = [
+  "https://t4.ftcdn.net/jpg/06/46/78/41/360_F_646784196_u1F6LtwEULzPKO7rXY1nUUS1RZqu5oLG.jpg",
+  "https://media.istockphoto.com/id/2224235754/photo/drawing-education-and-teacher-with-children-in-classroom-for-learning-students-and-creative.jpg?s=612x612&w=0&k=20&c=pnsJb3Eb2WJ4SWYyorVf2sDp47WEkYci6uUbTNnrE5Q=",
+  "https://thumbs.dreamstime.com/b/child-girl-schoolgirl-elementary-school-student-123686003.jpg"
+];
 
 // Component to render the multi-colored bubble text with "eyes"
 const BubbleHeading = ({ text }: { text: string }) => {
@@ -75,6 +82,8 @@ const BubbleHeading = ({ text }: { text: string }) => {
 };
 
 const Hero = () => {
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
   // 3D Interactive Setup
   const containerRef = useRef<HTMLDivElement>(null);
   const x = useMotionValue(0);
@@ -95,6 +104,14 @@ const Hero = () => {
 
   const particlesInit = useCallback(async (engine: Engine) => {
     await loadSlim(engine);
+  }, []);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentImageIndex((prevIndex) => (prevIndex + 1) % carouselImages.length);
+    }, 4000);
+
+    return () => clearInterval(timer);
   }, []);
 
   return (
@@ -210,12 +227,36 @@ const Hero = () => {
               transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
               className="relative w-full aspect-square max-w-[500px] xl:max-w-[600px] bg-slate-200 overflow-hidden shadow-2xl border-[12px] border-white z-10"
             >
-              <img
-                src="/preschool_clashroom.jpg"
-                alt="A Montessori classroom at Dhwani Cambridge"
-                className="absolute inset-0 w-full h-full object-cover"
-              />
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={currentImageIndex}
+                  initial={{ opacity: 0, scale: 1.2 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.9 }}
+                  transition={{ duration: 0.6 }}
+                  className="absolute inset-0"
+                >
+                  <img
+                    src={carouselImages[currentImageIndex]}
+                    alt={`Happy children at Dhwani Cambridge - Slide ${currentImageIndex + 1}`}
+                    className="w-full h-full object-cover"
+                  />
+                </motion.div>
+              </AnimatePresence>
             </motion.div>
+
+            {/* Carousel Dots */}
+            <div className="absolute -bottom-16 left-0 right-0 flex justify-center gap-3 z-30">
+              {carouselImages.map((_, idx) => (
+                <button
+                  key={idx}
+                  onClick={() => setCurrentImageIndex(idx)}
+                  className={`h-3 rounded-full transition-all duration-300 ${idx === currentImageIndex ? "w-10 bg-rose-500" : "w-3 bg-slate-300 hover:bg-slate-400"
+                    }`}
+                  aria-label={`Go to slide ${idx + 1}`}
+                />
+              ))}
+            </div>
 
           </motion.div>
 
