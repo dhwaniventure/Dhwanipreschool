@@ -194,9 +194,9 @@ const Footer = () => {
             </p>
 
             <div className="flex gap-4">
-              <SocialIcon href="https://www.facebook.com/littledreamersatcambridge/" icon={<Facebook className="w-5 h-5" />} bg="bg-[#1877F2]" />
+              <SocialIcon href="https://www.instagram.com/dhwani_venture/" icon={<Facebook className="w-5 h-5" />} bg="bg-[#1877F2]" />
               <SocialIcon href="https://www.instagram.com/dhwani_venture/" icon={<Instagram className="w-5 h-5" />} bg="bg-gradient-to-tr from-[#fdf497] via-[#fd5949] to-[#d6249f]" />
-              <SocialIcon href="https://www.youtube.com/@LittleDreamersAtCambridge" icon={<Youtube className="w-5 h-5" />} bg="bg-[#FF0000]" />
+              <SocialIcon href="https://www.instagram.com/dhwani_venture/" icon={<Youtube className="w-5 h-5" />} bg="bg-[#FF0000]" />
             </div>
           </motion.div>
 
