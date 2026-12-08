@@ -294,7 +294,7 @@ export default function AdmissionPage({
         <div className="container mx-auto px-6 relative z-10">
           <div className="text-center mb-16">
             <h2 className={`text-4xl md:text-5xl font-bold text-slate-800 mb-4 ${titleFont.className}`}>
-              Why <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-indigo-500">Dhawni Cambridge Montessori</span> Preschool & Daycare?
+              Why <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-indigo-500">Dhwani Cambridge Montessori</span> Preschool & Daycare?
             </h2>
             <div className="w-20 h-1.5 bg-gradient-to-r from-slate-200 to-transparent mx-auto rounded-full mb-12"></div>
           </div>
@@ -309,7 +309,7 @@ export default function AdmissionPage({
                 { title: "Expert & Passionate Educators", desc: "Our educators bring a strong understanding of early childhood development and participate in continuous professional learning to enhance their teaching practices and support children effectively." },
                 { title: "Flexible & Meaningful Curriculum", desc: "Our curriculum combines structure and flexibility, allowing educators to respond to each child’s developmental needs while providing stimulating, age-appropriate learning experiences." },
                 { title: "Safety & Security", desc: "Child safety is integral to our environment. CCTV surveillance and available live-monitoring facilities provide parents with added reassurance about their child’s safety and well-being." },
-                { title: "Mind Lab @ DCMPS", desc: "A space designed to inspire creative thinking, problem-solving, curiosity, and exploration, Mind Lab provides children with engaging experiences supported by trained educators and appropriate learning resources." },
+                { title: "Mind Lab @ Dhwani Cambridge Montessori Preschool", desc: "A space designed to inspire creative thinking, problem-solving, curiosity, and exploration, Mind Lab provides children with engaging experiences supported by trained educators and appropriate learning resources." },
                 { title: "Fun, Movement & Play", desc: "Children learn through movement and play. Our Fun Zone provides opportunities for children to develop coordination, confidence, social skills, creativity, and physical well-being in a safe and engaging environment." },
                 { title: "International-Standard Daycare", desc: "Our daycare programme offers a nurturing environment supported by trained staff, safety and hygiene practices, age-appropriate activities, and facilities designed around children’s comfort and well-being." },
                 { title: "Professional Teacher Development", desc: "Our teacher-training programmes help educators strengthen their understanding of Montessori principles, child development, and effective early-years teaching practices." },
@@ -341,7 +341,7 @@ export default function AdmissionPage({
                 className="mt-6 p-4 bg-indigo-50 rounded-xl border border-indigo-100"
               >
                 <p className="text-indigo-800 font-medium italic">
-                  Dhawni Cambridge Montessori Preschool & Daycare is where purposeful learning meets care, curiosity, independence, and joyful discovery.
+                  Dhwani Cambridge Montessori Preschool & Daycare is where purposeful learning meets care, curiosity, independence, and joyful discovery.
                 </p>
               </motion.div>
             </div>
@@ -389,7 +389,7 @@ export default function AdmissionPage({
               </h2>
               <div className="space-y-4 text-slate-600 leading-relaxed">
                 <p>
-                  Dhawni Cambridge Montessori Preschool follows a child-centred approach that allows every child to learn, explore, and progress at their own pace. Through individual and small-group activities, our educators provide personalised attention based on each child’s developmental needs.
+                  Dhwani Cambridge Montessori Preschool follows a child-centred approach that allows every child to learn, explore, and progress at their own pace. Through individual and small-group activities, our educators provide personalised attention based on each child’s developmental needs.
                 </p>
                 <p>
                   To maintain a safe, healthy, and nurturing environment, we follow essential guidelines covering school hours, attendance, health, safety, and emergency procedures.

@@ -34,7 +34,7 @@ const privacySections = [
    {
       icon: <Share2 className="w-6 h-6 text-rose-500" />,
       title: "Information Sharing and Disclosure",
-      content: "Dhwani Cambridge Montessori Pre School respects your privacy. We do not sell, trade, or otherwise transfer your personally identifiable information to outside parties without your consent, except to trusted third parties who assist us in operating our website or conducting our business, so long as those parties agree to keep this information confidential."
+      content: "Dhwani Cambridge Montessori Preschool respects your privacy. We do not sell, trade, or otherwise transfer your personally identifiable information to outside parties without your consent, except to trusted third parties who assist us in operating our website or conducting our business, so long as those parties agree to keep this information confidential."
    },
    {
       icon: <Lock className="w-6 h-6 text-emerald-500" />,
@@ -65,7 +65,7 @@ const PrivacyPolicyPage = () => {
                   <div className="mb-12 border-b border-slate-100 pb-8 text-center">
                      <h2 className={`text-3xl font-bold text-slate-800 mb-4 ${titleFont.className}`}>Our Commitment to Privacy</h2>
                      <p className="text-slate-600 text-lg leading-relaxed max-w-2xl mx-auto">
-                        At Dhwani Cambridge Montessori Pre School, we are committed to protecting the privacy and security of our students, parents, and website visitors. This policy outlines our practices.
+                        At Dhwani Cambridge Montessori Preschool, we are committed to protecting the privacy and security of our students, parents, and website visitors. This policy outlines our practices.
                      </p>
                   </div>
 

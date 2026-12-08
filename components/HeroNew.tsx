@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useState, useEffect, useCallback, useRef } from "react";
-import { motion, AnimatePresence, useMotionValue, useTransform, useSpring } from "framer-motion";
+import React, { useCallback, useRef } from "react";
+import { motion, useMotionValue, useTransform, useSpring } from "framer-motion";
 import { ArrowRight, PlayCircle, Cloud } from "lucide-react";
 import { Fredoka, Quicksand, Kalam, Luckiest_Guy } from 'next/font/google';
 import Link from "next/link";
@@ -32,13 +32,6 @@ const bubbleFont = Luckiest_Guy({
   subsets: ['latin'],
   weight: ['400']
 });
-
-// Dummy images for the carousel. 
-const carouselImages = [
-  "https://t4.ftcdn.net/jpg/06/46/78/41/360_F_646784196_u1F6LtwEULzPKO7rXY1nUUS1RZqu5oLG.jpg",
-  "https://media.istockphoto.com/id/2224235754/photo/drawing-education-and-teacher-with-children-in-classroom-for-learning-students-and-creative.jpg?s=612x612&w=0&k=20&c=pnsJb3Eb2WJ4SWYyorVf2sDp47WEkYci6uUbTNnrE5Q=",
-  "https://thumbs.dreamstime.com/b/child-girl-schoolgirl-elementary-school-student-123686003.jpg"
-];
 
 // Component to render the multi-colored bubble text with "eyes"
 const BubbleHeading = ({ text }: { text: string }) => {
@@ -82,8 +75,6 @@ const BubbleHeading = ({ text }: { text: string }) => {
 };
 
 const Hero = () => {
-  const [currentImageIndex, setCurrentImageIndex] = useState(0);
-
   // 3D Interactive Setup
   const containerRef = useRef<HTMLDivElement>(null);
   const x = useMotionValue(0);
@@ -104,14 +95,6 @@ const Hero = () => {
 
   const particlesInit = useCallback(async (engine: Engine) => {
     await loadSlim(engine);
-  }, []);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setCurrentImageIndex((prevIndex) => (prevIndex + 1) % carouselImages.length);
-    }, 4000);
-
-    return () => clearInterval(timer);
   }, []);
 
   return (
@@ -157,7 +140,7 @@ const Hero = () => {
               className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#6BCB77]/20 border-2 border-[#6BCB77] shadow-sm mb-6 transform -rotate-2 cursor-default"
             >
               <span className="text-lg animate-bounce">🎈</span>
-              <span className={`text-xs sm:text-sm font-extrabold text-emerald-700 tracking-wider uppercase ${bodyFont.className}`}>Admissions Open 2026</span>
+              <span className={`text-xs sm:text-sm font-extrabold text-emerald-700 tracking-wider uppercase ${bodyFont.className}`}>Admissions Open for 2027–28</span>
             </motion.div>
 
             {/* Giant Bold Title */}
@@ -182,19 +165,19 @@ const Hero = () => {
             <div className="relative mb-8 max-w-xl">
               <div className="absolute inset-0 bg-[#4D96FF]/20 rounded-3xl transform rotate-2"></div>
               <p className={`${bodyFont.className} relative text-slate-700 text-base sm:text-lg leading-relaxed font-semibold bg-white p-5 rounded-3xl border-2 border-[#4D96FF]/40 shadow-sm transform -rotate-1`}>
-                At Dhwani Cambridge Montessori, we are dedicated to creating an enriching early-learning experience that supports every child’s intellectual, emotional, social, and creative development. Our Montessori-based approach encourages independent learning while building essential foundations.
+                Bring Dhwani Cambridge Montessori’s Montessori-inspired early learning to your community through a franchise partnership. Explore the model, training, and support for your next step.
               </p>
             </div>
 
             {/* Colorful Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center lg:justify-start">
-              <Link href="/admission" className="w-full sm:w-auto">
+              <Link href="/franchise" className="w-full sm:w-auto">
                 <motion.button
                   whileHover={{ scale: 1.05, rotate: -1 }}
                   whileTap={{ scale: 0.95 }}
                   className={`${titleFont.className} w-full sm:w-auto bg-rose-500 hover:bg-rose-600 text-white px-6 py-4 rounded-3xl text-lg shadow-[0_8px_0_theme(colors.rose.700)] hover:shadow-[0_4px_0_theme(colors.rose.700)] hover:translate-y-1 active:shadow-none active:translate-y-2 transition-all flex items-center justify-center gap-3 border-2 border-transparent hover:border-black`}
                 >
-                  Enroll Now <ArrowRight className="w-6 h-6 stroke-[3px]" />
+                  Explore Franchise Opportunities <ArrowRight className="w-6 h-6 stroke-[3px]" />
                 </motion.button>
               </Link>
             </div>
@@ -227,36 +210,12 @@ const Hero = () => {
               transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
               className="relative w-full aspect-square max-w-[500px] xl:max-w-[600px] bg-slate-200 overflow-hidden shadow-2xl border-[12px] border-white z-10"
             >
-              <AnimatePresence mode="wait">
-                <motion.div
-                  key={currentImageIndex}
-                  initial={{ opacity: 0, scale: 1.2 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.9 }}
-                  transition={{ duration: 0.6 }}
-                  className="absolute inset-0"
-                >
-                  <img
-                    src={carouselImages[currentImageIndex]}
-                    alt={`Happy children at Dhwani Cambridge - Slide ${currentImageIndex + 1}`}
-                    className="w-full h-full object-cover"
-                  />
-                </motion.div>
-              </AnimatePresence>
+              <img
+                src="/preschool_clashroom.jpg"
+                alt="A Montessori classroom at Dhwani Cambridge"
+                className="absolute inset-0 w-full h-full object-cover"
+              />
             </motion.div>
-
-            {/* Carousel Dots */}
-            <div className="absolute -bottom-16 left-0 right-0 flex justify-center gap-3 z-30">
-              {carouselImages.map((_, idx) => (
-                <button
-                  key={idx}
-                  onClick={() => setCurrentImageIndex(idx)}
-                  className={`h-3 rounded-full transition-all duration-300 ${idx === currentImageIndex ? "w-10 bg-rose-500" : "w-3 bg-slate-300 hover:bg-slate-400"
-                    }`}
-                  aria-label={`Go to slide ${idx + 1}`}
-                />
-              ))}
-            </div>
 
           </motion.div>
 

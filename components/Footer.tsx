@@ -10,7 +10,6 @@ import {
   Facebook,
   Instagram,
   Send,
-  Heart,
   ArrowRight,
   Youtube,
   Globe,
@@ -191,13 +190,13 @@ const Footer = () => {
             </Link>
 
             <p className={`${bodyFont.className} text-slate-600 text-base leading-relaxed font-bold max-w-sm`}>
-              Creating a foundation for lifelong learning through play, creativity, and exploration in a safe, loving environment at Dhwani Cambridge Montessori Preschool and Day Care.
+              Creating a foundation for lifelong learning through play, creativity, and exploration in a safe, loving environment at Dhwani Cambridge Montessori Preschool and Daycare.
             </p>
 
             <div className="flex gap-4">
-              <SocialIcon href="https://www.facebook.com/" icon={<Facebook className="w-5 h-5" />} bg="bg-[#1877F2]" />
-              <SocialIcon href="https://www.instagram.com/" icon={<Instagram className="w-5 h-5" />} bg="bg-gradient-to-tr from-[#fdf497] via-[#fd5949] to-[#d6249f]" />
-              <SocialIcon href="https://www.youtube.com/" icon={<Youtube className="w-5 h-5" />} bg="bg-[#FF0000]" />
+              <SocialIcon href="https://www.facebook.com/littledreamersatcambridge/" icon={<Facebook className="w-5 h-5" />} bg="bg-[#1877F2]" />
+              <SocialIcon href="https://www.instagram.com/dhwani_venture/" icon={<Instagram className="w-5 h-5" />} bg="bg-gradient-to-tr from-[#fdf497] via-[#fd5949] to-[#d6249f]" />
+              <SocialIcon href="https://www.youtube.com/@LittleDreamersAtCambridge" icon={<Youtube className="w-5 h-5" />} bg="bg-[#FF0000]" />
             </div>
           </motion.div>
 
@@ -315,7 +314,7 @@ const Footer = () => {
           className="pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4"
         >
           <p className={`${bodyFont.className} text-sm text-slate-500 font-bold flex flex-wrap justify-center items-center gap-1`}>
-            © 2026 Dhwani Cambridge Montessori. Made with <Heart className="w-4 h-4 text-rose-500 fill-rose-500 animate-bounce mx-1" /> by
+            © 2026 Dhwani Cambridge Montessori. Made with <span aria-hidden="true" className="mx-1 text-base leading-none text-rose-500">♥</span> by
             <a href="https://saasscale.in/" target="_blank" rel="noreferrer" className={`ml-1 text-indigo-500 hover:text-indigo-600 transition-colors ${handwritingFont.className} text-xl tracking-wide`}>
               Scale saas
             </a>

@@ -51,57 +51,79 @@ interface Program {
 const programs: Program[] = [
   {
     id: 1,
-    title: "Little Explorers",
-    subtitle: "Play Group – Age 2–3 Years",
-    description: "At Little Dreamers, our Little Explorers begin their joyful learning journey through play and imagination.",
-    fullDescription: "Activities are thoughtfully designed to build sensory awareness, strengthen motor skills, and encourage social interaction. Children learn to adapt, express themselves freely, and gain early confidence.",
+    title: "Little Minds",
+    subtitle: "1–2 Years",
+    description: "An enriching toddler programme that fosters early learning through exploration, discovery, and meaningful interactions.",
+    fullDescription: "Montessori-trained facilitators offer structured and free-play experiences that build language, sensory integration, motor coordination, confidence, and independence.",
     theme: "rose", 
     image: boywithcup,
     features: ["Sensory Play", "Social Interaction", "Motor Skills"],
-    ids: "#explorers"
+    ids: "#littleminds"
   },
   {
     id: 2,
-    title: "Curious Learners",
-    subtitle: "Nursery – Age 3–4 Years",
-    description: "Our Curious Learners explore the world of colors, numbers, and letters through fun, interactive activities.",
-    fullDescription: "This stage builds imagination, communication, and growing independence. Children learn to observe, question, express, and share their ideas.",
+    title: "Little Steps with Mommy",
+    subtitle: "Toddlers & Parent Programme",
+    description: "A special journey of learning and bonding for mothers and their toddlers.",
+    fullDescription: "Through music, movement, storytelling, and sensory experiences, children explore alongside a parent. The programme also helps parents understand developmental stages and support learning at home.",
     theme: "sky",
     image: girlwithbook,
     features: ["Early Phonics", "Number Sense", "Creative Arts"],
-    ids: "#learners"
+    ids: "#littlesteps"
   },
   {
     id: 3,
-    title: "Creative Thinkers",
-    subtitle: "LKG – Age 4–5 Years",
-    description: "Children strengthen early academic skills while exploring creativity, imagination, and expression.",
-    fullDescription: "Through phonics, storytelling, art, and group play, they build confidence. Each day encourages children to think creatively and communicate confidently.",
+    title: "Curious Minds",
+    subtitle: "Playgroup (2–3 Years)",
+    description: "An enriching Montessori experience within a thoughtfully prepared environment.",
+    fullDescription: "Practical life activities, language, early numeracy, sensorial experiences, creative arts, and nature-based learning build coordination, problem-solving, communication, and social awareness.",
     theme: "purple",
     image: boywithelephant,
     features: ["Public Speaking", "Logical Reasoning", "Collaborative Play"],
-    ids: "#thinkers"
+    ids: "#curiousminds"
   },
   {
     id: 4,
-    title: "Future Leaders",
-    subtitle: "UKG – Age 5–6 Years",
-    description: "Prepares children for formal schooling by building a strong foundation in academics and life skills.",
-    fullDescription: "With structured learning in language, math, and environmental studies, children develop clarity in concepts and confidence in application.",
+    title: "Emerging Learners",
+    subtitle: "Nursery (3–4 Years)",
+    description: "A strong academic and developmental foundation through hands-on learning.",
+    fullDescription: "Children develop early literacy, numeracy, environmental awareness, and critical thinking through Montessori materials and active participation in classroom learning centres.",
     theme: "teal",
     image: girlonswing,
     features: ["School Readiness", "Advanced Math", "Leadership Skills"],
-    ids: "#leaders"
+    ids: "#emerginglearners"
   },
   {
     id: 5,
-    title: "Day Care Service",
-    subtitle: "Flexible Hours – 2 Years+",
-    description: "A home away from home where your child is cared for in a safe, engaging, and loving environment.",
-    fullDescription: "Our Day Care program offers structured relaxation, nutritious snacks, and supervised play activities giving parents peace of mind.",
+    title: "Ready for Tomorrow",
+    subtitle: "LKG (4–5 Years)",
+    description: "Building the skills, confidence, and independence children need for their next stage of learning.",
+    fullDescription: "Purposeful Montessori activities and collaborative learning experiences help children advance academically while developing leadership, empathy, teamwork, and responsibility.",
     theme: "amber",
     image: boywithbrush,
-    features: ["Nutritious Meals", "Safe Environment", "Homework Help"],
+    features: ["Academic Readiness", "Independence", "Life Skills"],
+    ids: "#readyfortomorrow"
+  },
+  {
+    id: 6,
+    title: "Future Achievers",
+    subtitle: "UKG (5–6 Years)",
+    description: "Equipping children with the knowledge, skills, and confidence for lifelong learning.",
+    fullDescription: "Montessori materials, experiential learning, and collaborative activities develop advanced literacy, numeracy, reasoning, problem-solving, creativity, and communication.",
+    theme: "rose",
+    image: girlonswing,
+    features: ["Advanced Literacy", "Reasoning", "Communication"],
+    ids: "#futureachievers"
+  },
+  {
+    id: 7,
+    title: "Daycare",
+    subtitle: "Flexible Care",
+    description: "A safe, nurturing environment with a balanced routine of learning, play, rest, and recreation.",
+    fullDescription: "Trained caregivers and educators support children through a structured daily routine while parents are away.",
+    theme: "sky",
+    image: boywithbrush,
+    features: ["Safe Environment", "Play & Learning", "Rest & Recreation"],
     ids: "#daycare"
   }
 ];

@@ -164,8 +164,9 @@ const CentersPage: React.FC = () => {
   const [admissionOpenDB, setAdmissionOpenDB] = useState<LocationData>({});
   const [openingShortlyDB, setOpeningShortlyDB] = useState<LocationData>({});
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState(false);
 
-  const [activeTab, setActiveTab] = useState<'open' | 'shortly'>('shortly');
+  const [activeTab, setActiveTab] = useState<'open' | 'shortly'>('open');
 
   const [selectedCountry, setSelectedCountry] = useState<string>("");
   const [selectedState, setSelectedState] = useState<string>("");
@@ -177,38 +178,57 @@ const CentersPage: React.FC = () => {
   const activeDB = activeTab === 'open' ? admissionOpenDB : openingShortlyDB;
 
   useEffect(() => {
+    let isActive = true;
+    let timeoutId: ReturnType<typeof setTimeout> | undefined;
+
     const fetchCenters = async () => {
       setLoading(true);
-      const { data, error } = await supabase.from('centers').select('*');
+      setLoadError(false);
 
-      if (error) {
-        console.error("Error fetching centers:", error);
-        setLoading(false);
-        return;
-      }
+      try {
+        const centersRequest = supabase.from('centers').select('*');
+        const timeoutRequest = new Promise<never>((_, reject) => {
+          timeoutId = setTimeout(() => reject(new Error('Center directory request timed out')), 10000);
+        });
+        const { data, error } = await Promise.race([centersRequest, timeoutRequest]);
 
-      const openDB: LocationData = {};
-      const shortlyDB: LocationData = {};
-
-      data.forEach((center: Center) => {
-        const targetDB = center.status === 'open' ? openDB : shortlyDB;
-
-        if (!targetDB[center.country]) targetDB[center.country] = {};
-        if (!targetDB[center.country]![center.state]) targetDB[center.country]![center.state] = {};
-        if (!targetDB[center.country]![center.state]![center.city]) targetDB[center.country]![center.state]![center.city] = [];
-
-        const cityArray = targetDB[center.country]![center.state]![center.city];
-        if (cityArray) {
-          cityArray.push(center);
+        if (!isActive) return;
+        if (error) {
+          console.error("Error fetching centers:", error);
+          setLoadError(true);
+          return;
         }
-      });
 
-      setAdmissionOpenDB(openDB);
-      setOpeningShortlyDB(shortlyDB);
-      setLoading(false);
+        const openDB: LocationData = {};
+        const shortlyDB: LocationData = {};
+
+        (data ?? []).forEach((center: Center) => {
+          const targetDB = center.status === 'open' ? openDB : shortlyDB;
+
+          if (!targetDB[center.country]) targetDB[center.country] = {};
+          if (!targetDB[center.country]![center.state]) targetDB[center.country]![center.state] = {};
+          if (!targetDB[center.country]![center.state]![center.city]) targetDB[center.country]![center.state]![center.city] = [];
+
+          const cityArray = targetDB[center.country]![center.state]![center.city];
+          if (cityArray) cityArray.push(center);
+        });
+
+        setAdmissionOpenDB(openDB);
+        setOpeningShortlyDB(shortlyDB);
+      } catch (error) {
+        console.error("Error loading centers:", error);
+        if (isActive) setLoadError(true);
+      } finally {
+        if (timeoutId) clearTimeout(timeoutId);
+        if (isActive) setLoading(false);
+      }
     };
 
     fetchCenters();
+    return () => {
+      isActive = false;
+      if (timeoutId) clearTimeout(timeoutId);
+    };
   }, []);
 
   useEffect(() => {
@@ -329,6 +349,16 @@ const CentersPage: React.FC = () => {
             <div className="flex flex-col items-center justify-center py-20">
               <Loader2 className="w-12 h-12 text-indigo-500 animate-spin mb-4" />
               <h3 className="text-xl font-bold text-slate-600">Loading centers...</h3>
+            </div>
+          ) : loadError ? (
+            <div className="text-center py-20 px-6 bg-white/80 backdrop-blur-xl rounded-[2.5rem] shadow-[0_20px_50px_-12px_rgba(0,0,0,0.1)] border border-white max-w-3xl mx-auto">
+              <h3 className={`text-3xl font-bold text-slate-700 mb-3 ${titleFont.className}`}>Our center directory is being updated</h3>
+              <p className="text-slate-500 text-lg max-w-xl mx-auto">
+                We couldn&apos;t load the centre list just now. While we prepare to announce our first centre, explore franchise opportunities with Dhwani Cambridge Montessori.
+              </p>
+              <Link href="/franchise" className="inline-flex mt-6 bg-gradient-to-r from-indigo-500 to-purple-500 text-white px-8 py-3 rounded-xl font-bold hover:shadow-indigo-500/30 hover:-translate-y-1 transition-all shadow-lg">
+                Explore Franchise Opportunities
+              </Link>
             </div>
           ) : (
             <>
@@ -502,21 +532,18 @@ const CentersPage: React.FC = () => {
 
                   {activeTab === 'open' ? (
                     <>
-                      <h3 className={`text-3xl font-bold text-slate-700 mb-2 ${titleFont.className}`}>No Centers Available</h3>
-                      <p className="text-slate-500 text-lg max-w-md mx-auto">
-                        Currently, there are no centers accepting admissions in this area. Please check back later or view our upcoming centers.
+                      <h3 className={`text-3xl font-bold text-slate-700 mb-2 ${titleFont.className}`}>Our first centre is coming soon</h3>
+                      <p className="text-slate-500 text-lg max-w-xl mx-auto">
+                        Dhwani Cambridge Montessori is focused on building its franchise network. Centre locations and admissions details will be shared when the first centre opens.
                       </p>
-                      <button
-                        onClick={() => setActiveTab('shortly')}
-                        className="mt-6 bg-gradient-to-r from-sky-400 to-indigo-500 text-white px-8 py-3 rounded-xl font-bold hover:shadow-indigo-500/30 hover:-translate-y-1 transition-all shadow-lg"
-                      >
-                        View Upcoming Centers
-                      </button>
+                      <Link href="/franchise" className="inline-flex mt-6 bg-gradient-to-r from-sky-400 to-indigo-500 text-white px-8 py-3 rounded-xl font-bold hover:shadow-indigo-500/30 hover:-translate-y-1 transition-all shadow-lg">
+                        Explore Franchise Opportunities
+                      </Link>
                     </>
                   ) : (
                     <>
-                      <h3 className={`text-3xl font-bold text-slate-700 mb-2 ${titleFont.className}`}>No upcoming centers found</h3>
-                      <p className="text-slate-500 text-lg max-w-md mx-auto">We don&apos;t have any centers opening shortly in this area yet.</p>
+                      <h3 className={`text-3xl font-bold text-slate-700 mb-2 ${titleFont.className}`}>Centre announcements are coming soon</h3>
+                      <p className="text-slate-500 text-lg max-w-md mx-auto">We&apos;ll share opening details here as soon as locations are confirmed.</p>
                     </>
                   )}
                 </div>

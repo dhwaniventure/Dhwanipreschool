@@ -130,7 +130,7 @@ const USPSection = () => {
           <div className="flex flex-col gap-12 order-2 lg:order-1">
             <USPItem
               title="Designed Around Every Child"
-              text="At Dhawni Cambridge Montessori, our learning environments are created with the individual child in mind. Every classroom offers carefully planned experiences that encourage curiosity, independence, and discovery while respecting each child's unique pace, interests, and learning style."
+              text="At Dhwani Cambridge Montessori, our learning environments are created with the individual child in mind. Every classroom offers carefully planned experiences that encourage curiosity, independence, and discovery while respecting each child's unique pace, interests, and learning style."
               icon={<BookOpen size={28} />}
               colorClass="bg-purple-400"
               textColorClass="text-purple-500"

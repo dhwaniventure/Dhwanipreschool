@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import {
   Menu, X, ArrowRight, Sparkles, Facebook, Instagram, Twitter, Youtube,
-  Phone, AlertTriangle, Home, BookOpen, ShieldCheck, GraduationCap,
+  Phone, Home, BookOpen, ShieldCheck, GraduationCap,
   MapPin, Mail, Gamepad2, Users
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -67,7 +67,7 @@ const Navbar = () => {
 
   const socialLinks = [
     { icon: Facebook, href: "https://www.facebook.com/littledreamersatcambridge/", className: "text-blue-600 bg-blue-50 hover:bg-blue-100" },
-    { icon: Instagram, href: "https://www.instagram.com/little_dreamers_at_cambridge/", className: "text-pink-600 bg-pink-50 hover:bg-pink-100" },
+    { icon: Instagram, href: "https://www.instagram.com/dhwani_venture/", className: "text-pink-600 bg-pink-50 hover:bg-pink-100" },
     { icon: Youtube, href: "https://www.youtube.com/@LittleDreamersAtCambridge", className: "text-red-600 bg-red-50 hover:bg-red-100" },
   ];
 
@@ -90,10 +90,9 @@ const Navbar = () => {
             }}
           >
             <span>Call Us : +91 90715 25966</span>
-            <span className="flex items-center gap-2">
-              <AlertTriangle className="text-amber-400 w-4 h-4 shrink-0" />
-              <span><strong className="text-white">Public Notice:</strong> Any unauthorized instances of using the Dhwani Cambridge website are strictly prohibited.</span>
-            </span>
+            <Link href="/franchise" className="hover:text-amber-200 transition-colors">
+              Franchise opportunities: bring Dhwani Cambridge Montessori to your community
+            </Link>
           </motion.div>
         </div>
       </div>

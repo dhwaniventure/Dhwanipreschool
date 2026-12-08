@@ -41,7 +41,7 @@ const themeColors: ThemeColor[] = ['rose', 'sky', 'purple', 'teal', 'amber'];
 const faqData = [
   {
     question: "What is our Vision?",
-    answer: "At Dhawni Cambridge Montessori Pre School, we nurture confident, independent, and compassionate learners through the internationally acclaimed Montessori philosophy of Dr Maria Montessori. We create a joyful and caring environment that encourages curiosity, critical thinking, confidence, and a lifelong love for learning. At DCMPS, we don't just prepare children for school; we prepare them for life.",
+    answer: "At Dhwani Cambridge Montessori Preschool, we nurture confident, independent, and compassionate learners through the internationally acclaimed Montessori philosophy of Dr Maria Montessori. We create a joyful and caring environment that encourages curiosity, critical thinking, confidence, and a lifelong love for learning. At Dhwani Cambridge Montessori Preschool, we don't just prepare children for school; we prepare them for life.",
     icon: Sparkles
   },
   {

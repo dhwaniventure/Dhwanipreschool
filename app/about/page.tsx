@@ -53,10 +53,10 @@ const aboutSections = [
     title: "Our Vision",
     content: (
       <div className="space-y-4">
-        <p>At Dhawni Cambridge Montessori Pre School, we nurture confident, independent, and compassionate learners through the internationally acclaimed Montessori philosophy of Dr Maria Montessori.</p>
+        <p>At Dhwani Cambridge Montessori Preschool, we nurture confident, independent, and compassionate learners through the internationally acclaimed Montessori philosophy of Dr Maria Montessori.</p>
         <p>Our child-centred curriculum combines global Montessori practices with hands-on learning, creativity, exploration, and meaningful experiences. We create a joyful and caring environment that encourages curiosity, critical thinking, confidence, and a lifelong love for learning.</p>
         <p>In collaboration with experienced Montessori experts, trained educators, teachers, and parents, we focus on the holistic development of every child—nurturing the mind, body, and spirit while preparing them for a confident transition to formal schooling.</p>
-        <p className="font-bold text-indigo-500 text-xl">At DCMPS, we don't just prepare children for school; we prepare them for life.</p>
+        <p className="font-bold text-indigo-500 text-xl">At Dhwani Cambridge Montessori Preschool, we don't just prepare children for school; we prepare them for life.</p>
       </div>
     ),
     image: boysitting,
@@ -68,11 +68,11 @@ const aboutSections = [
     title: "The Montessori Way of Learning",
     content: (
       <div className="space-y-4">
-        <p>At Dhawni Cambridge Montessori Pre School offers a thoughtfully designed Montessori curriculum inspired by global research and the philosophy of Dr Maria Montessori. Our approach focuses on the holistic development of every child, nurturing curiosity, independence, creativity, confidence, and a lifelong love for learning.</p>
+        <p>Dhwani Cambridge Montessori Preschool offers a thoughtfully designed Montessori curriculum inspired by global research and the philosophy of Dr Maria Montessori. Our approach focuses on the holistic development of every child, nurturing curiosity, independence, creativity, confidence, and a lifelong love for learning.</p>
         <p>We recognise that every child is unique. Our child-centred learning environment allows children to explore their individual interests, learning styles, and creative potential through meaningful, hands-on experiences.</p>
         <p>With the guidance of Montessori experts, trained educators, teachers, and engaged families, we create a supportive environment where children can grow socially, emotionally, intellectually, and creatively.</p>
         <p>Learning extends beyond the classroom through experiences with nature, the community, and the world around us. We believe these experiences help children become more aware, responsible, and connected individuals.</p>
-        <p>At DCMPS, we see education as more than preparing children for school. We strive to prepare them for life—helping them become confident, capable, compassionate, and responsible members of the world.</p>
+        <p>At Dhwani Cambridge Montessori Preschool, we see education as more than preparing children for school. We strive to prepare them for life—helping them become confident, capable, compassionate, and responsible members of the world.</p>
       </div>
     ),
     image: girlwithbook,
@@ -84,7 +84,7 @@ const aboutSections = [
     title: "Building Strong Foundations (Approach)",
     content: (
       <div className="space-y-4">
-        <p>At Dhawni Cambridge Montessori Pre School place special emphasis on the formative years from 12 months to 6 years, when children develop the foundations that influence their future learning and growth.</p>
+        <p>Dhwani Cambridge Montessori Preschool places special emphasis on the formative years from 12 months to 6 years, when children develop the foundations that influence their future learning and growth.</p>
         <p>Our dedicated educators combine professional expertise with current insights from child development and educational neuroscience to create an enriching early learning experience.</p>
         <p>Through a thoughtfully designed and academically engaging curriculum, we respect each child’s individuality while providing the flexibility, encouragement, and support they need to reach their full potential.</p>
       </div>
@@ -101,7 +101,7 @@ const aboutSections = [
         <p>Our Montessori approach is designed to transform children from passive learners into active explorers.</p>
         <p>Through hands-on Montessori materials and thoughtfully prepared learning environments, children develop essential foundations in reading, language, mathematics, communication, creativity, and problem-solving while strengthening their sensory and motor skills.</p>
         <p>Every child is encouraged to explore at their own pace and make meaningful choices within clear and supportive boundaries. This freedom fosters curiosity, concentration, self-discipline, confidence, and independence.</p>
-        <p>At Dhawni Cambridge Montessori Pre School, we create opportunities for children to discover not only the world around them, but also their own unique potential.</p>
+        <p>At Dhwani Cambridge Montessori Preschool, we create opportunities for children to discover not only the world around them, but also their own unique potential.</p>
       </div>
     ),
     image: girlonswing,
@@ -114,7 +114,7 @@ const aboutSections = [
     content: (
       <div className="space-y-4">
         <p>Our Montessori environment is designed around one fundamental belief: every child is unique.</p>
-        <p>At Dhawni Cambridge Montessori Pre School, children are given the time, space, and freedom to learn at their own pace. Teachers work individually and in small groups, carefully observing each child and guiding their learning according to their interests, abilities, and developmental needs.</p>
+        <p>At Dhwani Cambridge Montessori Preschool, children are given the time, space, and freedom to learn at their own pace. Teachers work individually and in small groups, carefully observing each child and guiding their learning according to their interests, abilities, and developmental needs.</p>
         <p>Instead of traditional classroom instruction, our educators create opportunities for hands-on exploration. Children engage with carefully selected Montessori materials, books, art, music, building activities, and practical experiences that encourage curiosity and creativity.</p>
         <p>Through play, exploration, and meaningful choices, children develop concentration, independence, problem-solving skills, confidence, and a genuine love for learning.</p>
         <p className="font-bold text-amber-500 text-lg">We don't simply tell children what to learn—we create an environment where they can discover it for themselves.</p>
@@ -131,7 +131,7 @@ const aboutSections = [
       <div className="space-y-4">
         <p>The Montessori approach begins with a simple belief: children are naturally curious and capable of learning.</p>
         <p>Inspired by Dr Maria Montessori’s concept of the absorbent mind, our method recognises that young children learn continuously from their surroundings. Every interaction, experience, movement, and observation becomes a learning opportunity.</p>
-        <p>At Dhawni Cambridge Montessori Pre School, children are placed at the heart of the educational experience. We create a nurturing environment that supports not only academic foundations, but also independence, confidence, communication, social skills, emotional development, and creativity.</p>
+        <p>At Dhwani Cambridge Montessori Preschool, children are placed at the heart of the educational experience. We create a nurturing environment that supports not only academic foundations, but also independence, confidence, communication, social skills, emotional development, and creativity.</p>
         <p>Our teachers act as facilitators and guides. They observe each child, prepare purposeful learning spaces, introduce appropriate Montessori materials, and provide support when required—while allowing children the freedom to explore and discover for themselves.</p>
       </div>
     ),
@@ -152,7 +152,7 @@ const aboutSections = [
           <li className="flex gap-2"><span className="text-rose-500 mt-1">✦</span> <span><strong>Respect & Independence:</strong> Children are encouraged to make choices, develop self-discipline, and take responsibility for their learning.</span></li>
           <li className="flex gap-2"><span className="text-rose-500 mt-1">✦</span> <span><strong>Observation:</strong> Teachers observe each child to understand their interests, abilities, and developmental needs.</span></li>
         </ul>
-        <p className="font-bold text-rose-500 text-lg mt-4">At DCMPS, we guide rather than dictate, nurture rather than instruct, and create opportunities for every child to discover their potential.</p>
+        <p className="font-bold text-rose-500 text-lg mt-4">At Dhwani Cambridge Montessori Preschool, we guide rather than dictate, nurture rather than instruct, and create opportunities for every child to discover their potential.</p>
       </div>
     ),
     image: boywithbrush,
@@ -164,7 +164,7 @@ const aboutSections = [
     title: "Where Children Feel Safe to Grow",
     content: (
       <div className="space-y-4">
-        <p>At Dhawni Cambridge Montessori Pre School, we believe a child’s learning begins with feeling safe, valued, and cared for.</p>
+        <p>At Dhwani Cambridge Montessori Preschool, we believe a child’s learning begins with feeling safe, valued, and cared for.</p>
         <p>Our warm and child-centred environment encourages children to explore their surroundings, express themselves freely, and develop confidence at their own pace. Every learning space is thoughtfully designed to support the changing needs and developmental stages of growing children.</p>
         <p>Through creative activities such as art, craft, drama, music, and hands-on exploration, children are given opportunities to discover their interests and express their unique personalities.</p>
         <p>Our supportive teachers create positive relationships that encourage self-esteem, independence, communication, and a love for learning.</p>
@@ -181,7 +181,7 @@ const aboutSections = [
     title: "Inspiring Learning Spaces & Classrooms",
     content: (
       <div className="space-y-4">
-        <p>At Dhawni Cambridge Montessori Pre School, we believe the learning environment plays an important role in shaping a child’s experience and development. Our classrooms are designed to be safe, welcoming, organised, and engaging, with carefully selected Montessori materials that encourage children to explore and learn through hands-on experiences.</p>
+        <p>At Dhwani Cambridge Montessori Preschool, we believe the learning environment plays an important role in shaping a child’s experience and development. Our classrooms are designed to be safe, welcoming, organised, and engaging, with carefully selected Montessori materials that encourage children to explore and learn through hands-on experiences.</p>
         <p className="font-bold">The environment supports children by:</p>
         <ul className="list-disc pl-5 space-y-1 mb-4">
           <li>Building independence and confidence</li>
@@ -192,7 +192,7 @@ const aboutSections = [
           <li>Creating a calm and focused atmosphere</li>
         </ul>
         <p>Rather than filling the classroom with unnecessary commercial displays, we create meaningful surroundings that reflect the children’s own learning and experiences. Carefully selected, open-ended materials encourage creativity, exploration, problem-solving, and independent thinking, while dedicated reading spaces nurture early literacy and a lifelong love of books.</p>
-        <p>We place the highest importance on maintaining a clean, safe, and hygienic environment. Every classroom at DCMPS is designed with one purpose—to create a safe and inspiring space where children can learn, connect, and grow with confidence.</p>
+        <p>We place the highest importance on maintaining a clean, safe, and hygienic environment. Every classroom at Dhwani Cambridge Montessori Preschool is designed with one purpose—to create a safe and inspiring space where children can learn, connect, and grow with confidence.</p>
       </div>
     ),
     image: girlwithbook,
@@ -205,27 +205,31 @@ const aboutSections = [
 const programs = [
   {
     title: "Little Minds (1–2 Years)",
-    desc: "The toddler years are a remarkable period of discovery, growth, and independence. Designed for children between 1 and 2 years of age, the Little Hearts Program embraces the Montessori philosophy of fostering self-directed learning within a nurturing environment. Children are encouraged to explore, experiment, and learn through meaningful experiences."
+    desc: "Little Minds supports children aged 1 to 2 through exploration, discovery, and meaningful interactions. Montessori-trained facilitators offer structured and free-play experiences that build language, sensory integration, motor coordination, confidence, and independence."
   },
   {
-    title: "Curious Minds (2–3 Years | Play Group)",
-    desc: "The Tender Hearts Program is thoughtfully designed to meet the developmental needs of children aged 2 to 3 years. We provide a warm, secure, and engaging learning environment where children enhance motor development, hand-eye coordination, concentration, language skills, and self-help abilities."
+    title: "Little Steps with Mommy (Toddlers & Parent)",
+    desc: "A special learning and bonding programme for mothers and toddlers. Through music, movement, storytelling, and sensory activities, children explore alongside a parent, who also receives guidance on supporting learning and development at home."
   },
   {
-    title: "Nursery (3–4 Years)",
+    title: "Curious Minds (2–3 Years | Playgroup)",
+    desc: "Curious Minds offers a prepared Montessori environment for children aged 2 to 3. Practical life activities, language, early numeracy, sensorial experiences, creative arts, and nature-based learning build coordination, problem-solving, communication, and social awareness."
+  },
+  {
+    title: "Emerging Learners (3–4 Years | Nursery)",
     desc: "We provide a rich and engaging learning environment where children aged 3 to 4 years develop foundational skills in Language, Mathematics, and Environmental Studies through hands-on Montessori experiences. Carefully prepared classrooms encourage children to think independently."
   },
   {
-    title: "LKG (4–5 Years)",
+    title: "Ready for Tomorrow (4–5 Years | LKG)",
     desc: "A well-balanced Montessori curriculum where children develop academic readiness while enhancing their confidence, communication, and social skills. Concepts in Mathematics, English, Hindi, and EVS are introduced through engaging and experiential learning methods."
   },
   {
-    title: "UKG (5–6 Years)",
+    title: "Future Achievers (5–6 Years | UKG)",
     desc: "Serving as a bridge between preschool and primary education, this program equips children with the knowledge, skills, and confidence required for future academic success. Children learn through a combination of Montessori materials, experiential learning, and interactive classroom experiences."
   },
   {
-    title: "Day Care",
-    desc: "Our Day Care Centre provides a safe, nurturing, and stimulating environment where children feel at home while parents enjoy complete peace of mind. Under the supervision of trained caregivers and educators, children enjoy a balanced routine that combines learning, play, rest, and recreation."
+    title: "Daycare",
+    desc: "Our Daycare Centre provides a safe, nurturing, and stimulating environment where children feel at home while parents enjoy complete peace of mind. Under the supervision of trained caregivers and educators, children enjoy a balanced routine that combines learning, play, rest, and recreation."
   },
   {
     title: "Mind Lab",

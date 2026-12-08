@@ -78,7 +78,7 @@ const programs: Program[] = [
   {
     id: 2,
     title: "Little Steps with Mommy",
-    subtitle: "Mom & Me Programme",
+    subtitle: "Toddlers & Parent Programme",
     description: "A special journey of learning and bonding for mothers and their toddlers.",
     fullDescription: "Through fun-filled activities, music, movement, storytelling, and sensory experiences, children explore the world while mothers actively participate. It helps parents understand developmental stages and provides guidance on supporting learning at home.",
     theme: "sky",

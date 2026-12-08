@@ -80,7 +80,7 @@ const EnrollmentPage = () => {
         >
           <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-[#B8F3D1]/30 text-emerald-700 rounded-full text-sm font-bold uppercase tracking-wider mb-4 border border-[#B8F3D1]/50">
             <Sparkles className="w-4 h-4" />
-            Admissions Open 2024-25
+            Admissions Open 2027–28
           </div>
           <h1 className="text-4xl lg:text-6xl font-fedorikanew text-gray-800 mb-6">
             Join Our <span className="text-[#FF8A80] relative">

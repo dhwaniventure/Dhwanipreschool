@@ -111,7 +111,7 @@ export const defaultFranchise: IFranchiseDetail = {
     email: "",
     phone: "",
     city: "",
-    budget: "Playway (5 to 6 lakh)", // Matches the default select option
+    budget: "₹10–15 lakh total (estimated)", // Matches the default select option
     property: "Yes, I own commercial property", // Matches the default select option
 };
 export const defaultlesson: IchapterDetails = {
